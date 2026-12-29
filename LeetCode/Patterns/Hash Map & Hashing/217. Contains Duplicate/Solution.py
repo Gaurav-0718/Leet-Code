@@ -1,9 +1,11 @@
 class Solution:
     def containsDuplicate(self, nums: list[int]) -> bool:
-        count = dict()
+        checker = dict()
+
         for i in nums:
-            if i in count:
+            if i in checker:
                 return True
             else:
-                count[i] = 1
+                checker[i] = 1
+        
         return False
